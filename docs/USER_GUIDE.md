@@ -1,3 +1,7 @@
+> **Historical Preview document.** The content below describes the earlier v0.9.x Preview and is retained for its original release. For the current **Professional v1.0.1 / deployment 1.0.21**, use the [current customer guide](https://ibusolution.com/docs/USER_GUIDE.html), [installation / activation](https://ibusolution.com/docs/INSTALLATION_UPGRADE.html), [release notes](https://github.com/IBU-Learning/IBU.Tools-Releases/releases/tag/v1.0.1), [EULA](https://ibusolution.com/docs/UserAgreement.txt) and [Privacy Notice](https://ibusolution.com/docs/PRIVACY.html). Current support: [support@ibusolution.com](mailto:support@ibusolution.com).
+
+---
+
 # IBU.Tools Help & Getting Started
 
 For product availability, supported Revit versions and downloads, see the [overview](../README.md). Read the [access conditions and limitations](RELEASE_NOTES.md#access-conditions-and-limitations) before use.
@@ -34,3 +38,4 @@ Close Revit. In Windows **Installed apps** / **Apps & features**, select **IBU.T
 - **Unexpected result:** stop, preserve a model copy and contact support with sanitised steps.
 
 [Contact support](SUPPORT.md) · [Privacy](PRIVACY.md)
+

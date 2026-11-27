@@ -1,3 +1,7 @@
+> **Historical Preview document.** The content below describes the earlier v0.9.x Preview and is retained for its original release. For the current **Professional v1.0.1 / deployment 1.0.21**, use the [current customer guide](https://ibusolution.com/docs/USER_GUIDE.html), [installation / activation](https://ibusolution.com/docs/INSTALLATION_UPGRADE.html), [release notes](https://github.com/IBU-Learning/IBU.Tools-Releases/releases/tag/v1.0.1), [EULA](https://ibusolution.com/docs/UserAgreement.txt) and [Privacy Notice](https://ibusolution.com/docs/PRIVACY.html). Current support: [support@ibusolution.com](mailto:support@ibusolution.com).
+
+---
+
 # IBU.Tools Release Notes
 
 ## v0.9.1 Preview — 11 October 2026
@@ -48,3 +52,4 @@ Excel Export / Import, Print Center with Naming Profile Builder, Sheet Manager, 
 - Pristine-machine validation, runtime network tracing and live expiry UX testing remain unverified.
 
 [Getting started](USER_GUIDE.md) · [Downloads](https://github.com/IBU-Learning/IBU.Tools-Releases/releases) · [Support](SUPPORT.md)
+
