@@ -4,11 +4,11 @@
 
 IBU.Tools brings drawing output, sheet management, Excel exchange, parameter management and model review into one Autodesk Revit add-in.
 
-Public product version **1.0.1**, deployment build **1.0.21**. Project-to-shared parameter conversion is deferred and excluded; other Parameter Manager functions remain available.
+Current version: **1.0.1**. Project-to-shared parameter conversion is deferred and excluded; other Parameter Manager functions remain available.
 
 ## Install and activate
 
-1. Close Revit and download the [official Windows installer](https://github.com/IBU-Learning/IBU.Tools-Releases/releases/download/v1.0.1/IBU.Tools-v1.0.1-Setup.exe).
+1. Close Revit and download the [official Windows installer](https://ibusolution.com/download?source=github).
 2. Verify its SHA-256 below, then double-click Setup in the Windows account that will use IBU.Tools. Review the EULA and Privacy Notice. Owned earlier installations upgrade automatically; the same verified bundle repairs automatically. See the [installation and migration guide](https://ibusolution.com/docs/INSTALLATION_UPGRADE.html) for legacy installations.
 3. Select **Start Free Trial** explicitly for the optional independent 30-day local trial, or enter your purchaser email and licence key in **Manage License / Account** and select **Activate Professional** once.
 
