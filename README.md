@@ -1,6 +1,6 @@
 # IBU.Tools Professional
 
-[**Download v1.0.2**](https://ibusolution.com/download) · [Release notes](docs/RELEASE-NOTES-v1.0.2.md) · [Plans and pricing](https://ibusolution.com/tools#pricing) · [Help Center](https://ibusolution.com/docs/help/)
+[**Download v1.0.3**](https://ibusolution.com/download) · [Release notes](docs/RELEASE-NOTES-v1.0.3.md) · [Plans and pricing](https://ibusolution.com/tools#pricing) · [Help Center](https://ibusolution.com/docs/help/)
 
 Autodesk® Revit® tools for drawing output, sheets, Excel schedule data, parameters and model checks. Five workflows in one add-in, with an optional 30-day trial.
 
@@ -16,8 +16,6 @@ Autodesk® Revit® tools for drawing output, sheets, Excel schedule data, parame
 - Revit 2025
 - Revit 2026.5 and later updates within 2026
 - Revit 2027
-
-Revit 2025 note: updates 2025.0–2025.4 and 2025.5.1 (build 25.5.10.17) are supported; other 2025.5 and later 2025 updates are not.
 
 ## Trial and license
 
@@ -45,9 +43,9 @@ Polar is the merchant of record. Use the [Polar customer portal](https://polar.s
 2. Verify its SHA-256, then run Setup in the Windows account that will use IBU.Tools.
 3. In Revit, select **Start Free Trial**, or activate a purchased license in **Manage License / Account**.
 
-`IBU.Tools-v1.0.2-Setup.exe`, 17,167,710 bytes, SHA-256:
+`IBU.Tools-v1.0.3-Setup.exe`, 17,171,166 bytes, SHA-256:
 
-`6900E7C2F74A3AE42E6D19F40F4AE2113A990BFA349F7BB8159555AF3E82FCE3`
+`1C826F9E1E6F830D6352741EE043EB5032382A2DC72BE571CD8FF5B90FB9D77F`
 
 The installer is not code signed, so Windows may show a publisher warning.
 
